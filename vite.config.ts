@@ -1,18 +1,23 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Для GitHub Pages: замените 'mini-app' на название вашего репозитория
-const REPO_NAME = 'mini-app'
+// Название вашего репозитория на GitHub (для GitHub Pages)
+const REPO_NAME = 'mini-app-tgtg'
 
-export default defineConfig({
-  plugins: [react()],
-  base: '/',  // Для разработки всегда '/'
-  server: {
-    port: 3000,
-    host: true
-  },
-  build: {
-    outDir: 'dist',
-    assetsDir: 'assets'
+export default defineConfig(({ mode }) => {
+  // В production (npm run build) mode === 'production', в dev — 'development'
+  const base = mode === 'production' ? `/${REPO_NAME}/` : '/'
+
+  return {
+    plugins: [react()],
+    base,
+    server: {
+      port: 3000,
+      host: true
+    },
+    build: {
+      outDir: 'dist',
+      assetsDir: 'assets'
+    }
   }
 })
