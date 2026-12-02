@@ -1,0 +1,94 @@
+.calendar-day {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+}
+
+.calendar-day.empty {
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Прошедшая дата (не кликабельна, светло-серая) */
+.calendar-day.past {
+  color: #E8E0DD;
+  background: transparent;
+  cursor: not-allowed;
+}
+
+/* Недоступная дата (обычный день будущего, но не в списке доступных) */
+.calendar-day.unavailable:not(.past) {
+  color: #D1C8C3;
+  background: transparent;
+}
+
+/* Доступная дата */
+.calendar-day.available {
+  color: var(--color-btn-text);
+  background-color: var(--color-btn-primary);
+}
+
+.calendar-day.available:active {
+  transform: scale(0.92);
+  opacity: 0.9;
+}
+
+/* Выбранная дата */
+.calendar-day.selected {
+  background-color: var(--color-btn-primary);
+  color: var(--color-btn-text);
+  box-shadow: 0 0 0 2px var(--color-white), 0 0 0 4px var(--color-btn-primary);
+}
+
+.calendar-day.selected:active {
+  transform: scale(0.92);
+}
+
+/* Сегодня (если доступно) */
+.calendar-day.today.available:not(.selected) {
+  box-shadow: 0 0 0 2px var(--color-btn-primary);
+}
+
+/* Адаптивность */
+@media (max-width: 320px) {
+  .calendar-day {
+    width: 30px;
+    height: 30px;
+    font-size: 12px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 390px) {
+  .calendar-day {
+    width: 34px;
+    height: 34px;
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 430px) {
+  .calendar-day {
+    width: 36px;
+    height: 36px;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 430px) {
+  .calendar-day {
+    width: 38px;
+    height: 38px;
+    font-size: 14px;
+  }
+}

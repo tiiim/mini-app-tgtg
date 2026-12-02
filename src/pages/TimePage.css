@@ -1,0 +1,422 @@
+.time-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: env(safe-area-inset-top) 22px env(safe-area-inset-bottom) 22px;
+}
+
+/* Верхняя розовая плашка */
+.top-panel {
+  width: 100%;
+  height: 40px;
+  background-color: var(--color-bg-panel);
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  margin-bottom: 18px;
+  flex-shrink: 0;
+}
+
+/* Главный заголовок */
+.main-title {
+  font-size: 23px;
+  font-weight: 700;
+  color: #49383F;
+  line-height: 27px;
+  margin: 0 0 16px 0;
+  flex-shrink: 0;
+}
+
+/* Карточка выбранной даты */
+.date-card {
+  width: 100%;
+  height: 66px;
+  background-color: #FFFCFA;
+  border: 1px solid rgba(247, 210, 225, 0.5);
+  border-radius: 17px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.date-icon-wrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #F7D2E1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.date-icon {
+  color: var(--color-btn-primary);
+}
+
+.date-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.date-label {
+  font-size: 11px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  line-height: 1;
+}
+
+.date-value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #49383F;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Список доступного времени */
+.times-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  margin-bottom: 16px;
+}
+
+.time-button {
+  width: 100%;
+  height: 43px;
+  background-color: var(--color-btn-primary);
+  border-radius: 14px;
+  color: var(--color-btn-text);
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+  border: none;
+  cursor: pointer;
+}
+
+.time-button:active {
+  opacity: 0.85;
+  transform: scale(0.98);
+}
+
+/* Выбранное время */
+.time-button.selected {
+  box-shadow: 0 0 0 2px var(--color-white), 0 0 0 4px var(--color-btn-primary);
+}
+
+.time-button.selected:active {
+  transform: scale(0.98);
+}
+
+/* Сообщение об отсутствии времени */
+.no-times-message {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-text-secondary);
+  padding: 24px 16px;
+  line-height: 1.4;
+}
+
+/* Кнопка "Изменить день" */
+.change-day-button {
+  width: 100%;
+  height: 43px;
+  background-color: var(--color-btn-primary);
+  border-radius: 14px;
+  color: var(--color-btn-text);
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.15s ease;
+  border: none;
+  cursor: pointer;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+.change-day-button:active {
+  opacity: 0.85;
+  transform: scale(0.98);
+}
+
+.change-day-button svg {
+  flex-shrink: 0;
+}
+
+/* Нижняя подпись */
+.bottom-signature {
+  text-align: center;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--color-btn-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 12px;
+  flex-shrink: 0;
+}
+
+/* Нижний отступ */
+.bottom-spacer {
+  height: 40px;
+  flex-shrink: 0;
+}
+
+/* Состояние загрузки */
+.loading {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  color: var(--color-text-secondary);
+}
+
+/* Адаптивность */
+@media (max-width: 320px) {
+  .time-page {
+    padding: env(safe-area-inset-top) 18px env(safe-area-inset-bottom) 18px;
+  }
+
+  .top-panel {
+    height: 38px;
+    font-size: 16px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+  }
+
+  .main-title {
+    font-size: 21px;
+    line-height: 25px;
+    margin-bottom: 14px;
+  }
+
+  .date-card {
+    height: 60px;
+    border-radius: 15px;
+    padding: 12px 14px;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+  .date-icon-wrapper {
+    width: 36px;
+    height: 36px;
+    border-radius: 9px;
+  }
+
+  .date-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .date-label {
+    font-size: 10px;
+  }
+
+  .date-value {
+    font-size: 13px;
+  }
+
+  .time-button {
+    height: 40px;
+    font-size: 12px;
+    border-radius: 12px;
+  }
+
+  .change-day-button {
+    height: 40px;
+    font-size: 12px;
+    border-radius: 12px;
+  }
+
+  .bottom-signature {
+    font-size: 8px;
+    margin-top: 10px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 390px) {
+  .time-page {
+    padding: env(safe-area-inset-top) 22px env(safe-area-inset-bottom) 22px;
+  }
+
+  .top-panel {
+    height: 40px;
+    font-size: 18px;
+    margin-bottom: 18px;
+  }
+
+  .main-title {
+    font-size: 23px;
+    line-height: 27px;
+    margin-bottom: 16px;
+  }
+
+  .date-card {
+    height: 66px;
+    margin-bottom: 16px;
+  }
+
+  .time-button {
+    height: 43px;
+    font-size: 13px;
+  }
+
+  .change-day-button {
+    height: 43px;
+    font-size: 13px;
+  }
+
+  .bottom-signature {
+    font-size: 9px;
+    margin-top: 12px;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 430px) {
+  .time-page {
+    padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom) 24px;
+  }
+
+  .top-panel {
+    height: 42px;
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .main-title {
+    font-size: 24px;
+    line-height: 28px;
+    margin-bottom: 18px;
+  }
+
+  .date-card {
+    height: 70px;
+    border-radius: 18px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+  }
+
+  .date-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+  }
+
+  .date-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .date-label {
+    font-size: 12px;
+  }
+
+  .date-value {
+    font-size: 15px;
+  }
+
+  .time-button {
+    height: 46px;
+    font-size: 14px;
+    border-radius: 15px;
+  }
+
+  .change-day-button {
+    height: 46px;
+    font-size: 14px;
+    border-radius: 15px;
+  }
+
+  .bottom-signature {
+    font-size: 9px;
+    margin-top: 14px;
+  }
+}
+
+@media (min-width: 430px) {
+  .time-page {
+    max-width: 480px;
+    margin: 0 auto;
+    width: 100%;
+    padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom) 24px;
+  }
+
+  .top-panel {
+    height: 44px;
+    font-size: 19px;
+    margin-bottom: 22px;
+  }
+
+  .main-title {
+    font-size: 24px;
+    line-height: 28px;
+    margin-bottom: 20px;
+  }
+
+  .date-card {
+    height: 72px;
+    border-radius: 20px;
+    padding: 16px 20px;
+    margin-bottom: 20px;
+  }
+
+  .date-icon-wrapper {
+    width: 46px;
+    height: 46px;
+    border-radius: 12px;
+  }
+
+  .date-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .date-label {
+    font-size: 12px;
+  }
+
+  .date-value {
+    font-size: 15px;
+  }
+
+  .time-button {
+    height: 48px;
+    font-size: 14px;
+    border-radius: 16px;
+  }
+
+  .change-day-button {
+    height: 48px;
+    font-size: 14px;
+    border-radius: 16px;
+  }
+
+  .bottom-signature {
+    font-size: 9px;
+    margin-top: 16px;
+  }
+}

@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg-main: #F7F0E7;
+  --color-bg-panel: #F7D2E1;
+  --color-btn-primary: #BE167C;
+  --color-btn-text: #FFFFFF;
+  --color-text-primary: #62575C;
+  --color-text-secondary: #A88D98;
+  --color-white: #FFFFFF;
+}
+
+html, body, #root {
+  height: 100%;
+  min-height: 100dvh;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  touch-action: manipulation;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+img, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, textarea {
+  font-family: inherit;
+}
+
+.page-container {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom) 24px;
+  width: 100%;
+  max-width: 100%;
+}
+
+@media (max-width: 320px) {
+  .page-container {
+    padding: env(safe-area-inset-top) 20px env(safe-area-inset-bottom) 20px;
+  }
+}
+
+@media (min-width: 430px) {
+  .page-container {
+    padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom) 24px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+}

@@ -1,0 +1,220 @@
+.admin-booking-section {
+  flex-shrink: 0;
+}
+
+.section-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #49303D;
+  text-align: center;
+  margin: 0 0 10px 0;
+  line-height: 1.2;
+}
+
+.section-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.empty-state {
+  width: 100%;
+  min-height: 60px;
+  background-color: #FFFCFA;
+  border: 1px solid #EBDDD6;
+  border-radius: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 20px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #806D76;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Скелетоны для состояния загрузки */
+.booking-card-skeleton {
+  width: 100%;
+  min-height: 84px;
+  background-color: #FFFCFA;
+  border: 1px solid #EBDDD6;
+  border-radius: 26px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}
+
+.skeleton-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background-color: #FCE3ED;
+  flex-shrink: 0;
+}
+
+.skeleton-lines {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.skeleton-line {
+  height: 14px;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #F0E8E0 25%, #E8DDD4 50%, #F0E8E0 75%);
+  background-size: 200% 100%;
+  animation: skeleton-shimmer 1.5s ease-in-out infinite;
+}
+
+.skeleton-line.short {
+  width: 60%;
+}
+
+.skeleton-line.medium {
+  width: 80%;
+}
+
+@keyframes skeleton-shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* Адаптивность */
+@media (max-width: 320px) {
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 8px;
+  }
+
+  .section-list {
+    gap: 7px;
+  }
+
+  .empty-state {
+    min-height: 54px;
+    border-radius: 20px;
+    padding: 14px 18px;
+    font-size: 13px;
+  }
+
+  .booking-card-skeleton {
+    min-height: 76px;
+    border-radius: 22px;
+    padding: 16px 18px;
+    gap: 14px;
+  }
+
+  .skeleton-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 14px;
+  }
+
+  .skeleton-line {
+    height: 13px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 390px) {
+  .section-title {
+    font-size: 23px;
+    margin-bottom: 9px;
+  }
+
+  .section-list {
+    gap: 8px;
+  }
+
+  .empty-state {
+    min-height: 58px;
+    border-radius: 22px;
+    padding: 15px 19px;
+    font-size: 14px;
+  }
+
+  .booking-card-skeleton {
+    min-height: 80px;
+    border-radius: 24px;
+    padding: 17px 19px;
+    gap: 15px;
+  }
+
+  .skeleton-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 15px;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 430px) {
+  .section-title {
+    font-size: 24px;
+    margin-bottom: 10px;
+  }
+
+  .section-list {
+    gap: 8px;
+  }
+
+  .empty-state {
+    min-height: 60px;
+    border-radius: 24px;
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+
+  .booking-card-skeleton {
+    min-height: 84px;
+    border-radius: 26px;
+    padding: 18px 20px;
+    gap: 16px.
+  }
+
+  .skeleton-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 16px;
+  }
+}
+
+@media (min-width: 430px) {
+  .section-title {
+    font-size: 25px;
+    margin-bottom: 12px;
+  }
+
+  .section-list {
+    gap: 9px;
+  }
+
+  .empty-state {
+    min-height: 64px;
+    border-radius: 26px;
+    padding: 18px 22px;
+    font-size: 14px;
+  }
+
+  .booking-card-skeleton {
+    min-height: 88px;
+    border-radius: 28px;
+    padding: 20px 22px;
+    gap: 18px;
+  }
+
+  .skeleton-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 18px;
+  }
+}

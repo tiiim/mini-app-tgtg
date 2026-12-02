@@ -1,0 +1,211 @@
+.admin-booking-card {
+  width: 100%;
+  min-height: 84px;
+  background-color: #FFFCFA;
+  border: 1px solid #EBDDD6;
+  border-radius: 26px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+  text-align: left;
+}
+
+.admin-booking-card:hover {
+  background-color: #FFF8F5;
+  border-color: #E0D0C8;
+}
+
+.admin-booking-card:active {
+  background-color: #FFF0EA;
+  border-color: #D4C0B4;
+}
+
+.admin-booking-card:focus-visible {
+  outline: 2px solid var(--color-btn-primary);
+  outline-offset: 2px;
+}
+
+.card-icon-wrapper {
+  width: 44px;
+  height: 44px;
+  border-radius: 16px;
+  background-color: #FCE3ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.card-icon {
+  color: var(--color-btn-primary);
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.card-name {
+  font-size: 13px;
+  font-weight: 400;
+  color: #806D76;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-date {
+  font-size: 16px;
+  font-weight: 600;
+  color: #49303D;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.card-time {
+  font-size: 15px;
+  font-weight: 500;
+  color: #49303D;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Адаптивность */
+@media (max-width: 320px) {
+  .admin-booking-card {
+    min-height: 76px;
+    border-radius: 22px;
+    padding: 16px 18px;
+    gap: 14px;
+  }
+
+  .card-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 14px;
+  }
+
+  .card-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .card-name {
+    font-size: 12px;
+  }
+
+  .card-date {
+    font-size: 15px;
+  }
+
+  .card-time {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 390px) {
+  .admin-booking-card {
+    min-height: 80px;
+    border-radius: 24px;
+    padding: 17px 19px;
+    gap: 15px;
+  }
+
+  .card-icon-wrapper {
+    width: 42px;
+    height: 42px;
+    border-radius: 15px;
+  }
+
+  .card-icon {
+    width: 21px;
+    height: 21px;
+  }
+
+  .card-name {
+    font-size: 12px;
+  }
+
+  .card-date {
+    font-size: 16px;
+  }
+
+  .card-time {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 430px) {
+  .admin-booking-card {
+    min-height: 84px;
+    border-radius: 26px;
+    padding: 18px 20px;
+    gap: 16px;
+  }
+
+  .card-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    border-radius: 16px;
+  }
+
+  .card-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .card-name {
+    font-size: 13px;
+  }
+
+  .card-date {
+    font-size: 16px;
+  }
+
+  .card-time {
+    font-size: 15px;
+  }
+}
+
+@media (min-width: 430px) {
+  .admin-booking-card {
+    min-height: 88px;
+    border-radius: 28px;
+    padding: 20px 22px;
+    gap: 18px;
+  }
+
+  .card-icon-wrapper {
+    width: 48px;
+    height: 48px;
+    border-radius: 18px;
+  }
+
+  .card-icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .card-name {
+    font-size: 13px;
+  }
+
+  .card-date {
+    font-size: 17px;
+  }
+
+  .card-time {
+    font-size: 16px;
+  }
+}

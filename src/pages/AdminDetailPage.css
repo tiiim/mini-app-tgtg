@@ -1,0 +1,341 @@
+.admin-detail-page {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom) 24px;
+}
+
+/* Верхняя розовая плашка */
+.top-panel {
+  width: 100%;
+  height: 52px;
+  background-color: var(--color-bg-panel);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: 600;
+  color: #49303D;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+/* Основной контент */
+.detail-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 20px 12px;
+}
+
+.detail-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  max-width: 320px;
+}
+
+.placeholder-icon {
+  color: var(--color-btn-primary);
+  opacity: 0.5;
+  flex-shrink: 0;
+}
+
+.placeholder-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #49303D;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.placeholder-hint {
+  font-size: 13px;
+  font-weight: 400;
+  color: #806D76;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Нижний блок */
+.detail-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding-top: 20px;
+  margin-top: auto;
+  flex-shrink: 0;
+}
+
+/* Кнопка назад */
+.back-button {
+  width: 100%;
+  max-width: 380px;
+  height: 56px;
+  background-color: var(--color-btn-primary);
+  border-radius: 20px;
+  color: var(--color-btn-text);
+  font-size: 16px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+  flex-shrink: 0;
+}
+
+.back-button:active {
+  opacity: 0.85;
+  transform: scale(0.98);
+}
+
+/* Нижняя подпись */
+.bottom-signature {
+  text-align: center;
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--color-btn-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  flex-shrink: 0;
+}
+
+/* Нижний отступ */
+.bottom-spacer {
+  height: 70px;
+  flex-shrink: 0;
+}
+
+/* Адаптивность */
+@media (max-width: 320px) {
+  .admin-detail-page {
+    padding: env(safe-area-inset-top) 18px env(safe-area-inset-bottom) 18px;
+  }
+
+  .top-panel {
+    height: 48px;
+    font-size: 22px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+  }
+
+  .detail-content {
+    padding: 16px 10px;
+  }
+
+  .detail-placeholder {
+    gap: 14px;
+    max-width: 280px;
+  }
+
+  .placeholder-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .placeholder-text {
+    font-size: 16px;
+  }
+
+  .placeholder-hint {
+    font-size: 12px;
+  }
+
+  .detail-footer {
+    padding-top: 16px;
+    gap: 5px;
+  }
+
+  .back-button {
+    height: 50px;
+    border-radius: 17px;
+    font-size: 14px;
+    gap: 8px;
+  }
+
+  .bottom-signature {
+    font-size: 8px;
+  }
+
+  .bottom-spacer {
+    height: 60px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 390px) {
+  .admin-detail-page {
+    padding: env(safe-area-inset-top) 22px env(safe-area-inset-bottom) 22px;
+  }
+
+  .top-panel {
+    height: 50px;
+    font-size: 23px;
+    border-radius: 13px;
+    margin-bottom: 9px;
+  }
+
+  .detail-content {
+    padding: 18px 11px;
+  }
+
+  .detail-placeholder {
+    gap: 15px;
+    max-width: 300px;
+  }
+
+  .placeholder-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .placeholder-text {
+    font-size: 17px;
+  }
+
+  .placeholder-hint {
+    font-size: 13px;
+  }
+
+  .detail-footer {
+    padding-top: 18px;
+    gap: 5px;
+  }
+
+  .back-button {
+    height: 53px;
+    border-radius: 18px;
+    font-size: 15px;
+    gap: 9px;
+  }
+
+  .bottom-signature {
+    font-size: 9px;
+  }
+
+  .bottom-spacer {
+    height: 65px;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 430px) {
+  .admin-detail-page {
+    padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom) 24px;
+  }
+
+  .top-panel {
+    height: 52px;
+    font-size: 24px;
+    border-radius: 14px;
+    margin-bottom: 10px.
+  }
+
+  .detail-content {
+    padding: 20px 12px;
+  }
+
+  .detail-placeholder {
+    gap: 16px;
+    max-width: 320px;
+  }
+
+  .placeholder-icon {
+    width: 64px;
+    height: 64px;
+  }
+
+  .placeholder-text {
+    font-size: 18px;
+  }
+
+  .placeholder-hint {
+    font-size: 13px;
+  }
+
+  .detail-footer {
+    padding-top: 20px;
+    gap: 6px.
+  }
+
+  .back-button {
+    height: 56px.
+    border-radius: 20px.
+    font-size: 16px.
+    gap: 10px.
+  }
+
+  .bottom-signature {
+    font-size: 9px.
+  }
+
+  .bottom-spacer {
+    height: 70px.
+  }
+}
+
+@media (min-width: 430px) {
+  .admin-detail-page {
+    max-width: 480px;
+    margin: 0 auto;
+    width: 100%;
+    padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom) 24px;
+  }
+
+  .top-panel {
+    height: 54px.
+    font-size: 25px.
+    border-radius: 15px.
+    margin-bottom: 12px.
+  }
+
+  .detail-content {
+    padding: 24px 16px.
+  }
+
+  .detail-placeholder {
+    gap: 18px.
+    max-width: 360px.
+  }
+
+  .placeholder-icon {
+    width: 72px.
+    height: 72px.
+  }
+
+  .placeholder-text {
+    font-size: 19px.
+  }
+
+  .placeholder-hint {
+    font-size: 14px.
+  }
+
+  .detail-footer {
+    padding-top: 24px.
+    gap: 7px.
+  }
+
+  .back-button {
+    height: 58px.
+    border-radius: 22px.
+    font-size: 16px.
+    gap: 12px.
+  }
+
+  .bottom-signature {
+    font-size: 10px.
+  }
+
+  .bottom-spacer {
+    height: 80px.
+  }
+}
