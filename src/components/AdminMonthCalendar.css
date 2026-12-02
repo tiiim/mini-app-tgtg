@@ -1,0 +1,183 @@
+.admin-month-calendar {
+  width: 100%;
+  background-color: #FFFCFA;
+  border-radius: 24px;
+  border: 1px solid #EBDDD6;
+  padding: 18px;
+  box-shadow: none;
+  flex-shrink: 0;
+}
+
+.admin-month-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.admin-month-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #49303D;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.admin-selected-badge {
+  background-color: #FCE3ED;
+  color: #BE167C;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 12px;
+  white-space: nowrap;
+  min-width: 80px;
+  text-align: center;
+}
+
+.admin-week-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0;
+  margin-bottom: 12px;
+}
+
+.admin-week-day {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 400;
+  color: #806D76;
+  padding: 4px 0;
+  line-height: 1;
+}
+
+.admin-calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+/* Адаптивность */
+@media (max-width: 320px) {
+  .admin-month-calendar {
+    padding: 16px;
+    border-radius: 22px;
+  }
+
+  .admin-month-header {
+    margin-bottom: 20px;
+  }
+
+  .admin-month-title {
+    font-size: 19px;
+  }
+
+  .admin-selected-badge {
+    font-size: 11px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    min-width: 72px;
+  }
+
+  .admin-week-day {
+    font-size: 10px;
+    padding: 3px 0;
+  }
+
+  .admin-calendar-grid {
+    gap: 5px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 390px) {
+  .admin-month-calendar {
+    padding: 18px;
+    border-radius: 24px;
+  }
+
+  .admin-month-header {
+    margin-bottom: 24px;
+  }
+
+  .admin-month-title {
+    font-size: 20px;
+  }
+
+  .admin-selected-badge {
+    font-size: 12px;
+    padding: 6px 12px;
+    border-radius: 12px;
+    min-width: 80px;
+  }
+
+  .admin-week-day {
+    font-size: 11px;
+    padding: 4px 0;
+  }
+
+  .admin-calendar-grid {
+    gap: 6px;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 430px) {
+  .admin-month-calendar {
+    padding: 20px;
+    border-radius: 24px;
+  }
+
+  .admin-month-header {
+    margin-bottom: 24px;
+  }
+
+  .admin-month-title {
+    font-size: 20px;
+  }
+
+  .admin-selected-badge {
+    font-size: 12px;
+    padding: 6px 12px.
+    border-radius: 12px.
+    min-width: 80px.
+  }
+
+  .admin-week-day {
+    font-size: 11px.
+    padding: 4px 0.
+  }
+
+  .admin-calendar-grid {
+    gap: 6px.
+  }
+}
+
+@media (min-width: 430px) {
+  .admin-month-calendar {
+    padding: 20px;
+    border-radius: 24px.
+  }
+
+  .admin-month-header {
+    margin-bottom: 24px.
+  }
+
+  .admin-month-title {
+    font-size: 20px.
+  }
+
+  .admin-selected-badge {
+    font-size: 12px.
+    padding: 6px 12px.
+    border-radius: 12px.
+    min-width: 80px.
+  }
+
+  .admin-week-day {
+    font-size: 11px.
+    padding: 4px 0.
+  }
+
+  .admin-calendar-grid {
+    gap: 7px.
+  }
+}

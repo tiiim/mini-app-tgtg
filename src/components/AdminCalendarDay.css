@@ -1,0 +1,85 @@
+.admin-calendar-day {
+  aspect-ratio: 1;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  flex-shrink: 0;
+  width: 100%;
+  max-width: 44px;
+  margin: 0 auto;
+}
+
+.admin-calendar-day.empty {
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Прошедшая дата (не кликабельна, бледная) */
+.admin-calendar-day.past {
+  color: #E8E0DD;
+  background: transparent;
+  cursor: not-allowed;
+}
+
+/* Будущая невыбранная дата - кликабельна, светло-серая цифра */
+.admin-calendar-day.unselected {
+  color: #B9A8AA;
+  background: transparent;
+}
+
+.admin-calendar-day.unselected:active {
+  background-color: rgba(190, 22, 124, 0.1);
+  transform: scale(0.95);
+}
+
+/* Выбранная дата - малиновая кнопка с мягкими углами */
+.admin-calendar-day.selected {
+  background-color: #BE167C;
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.admin-calendar-day.selected:active {
+  transform: scale(0.95);
+  opacity: 0.9;
+}
+
+/* Адаптивность */
+@media (max-width: 320px) {
+  .admin-calendar-day {
+    font-size: 15px;
+    border-radius: 12px;
+    max-width: 40px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 390px) {
+  .admin-calendar-day {
+    font-size: 16px;
+    border-radius: 14px;
+    max-width: 42px;
+  }
+}
+
+@media (min-width: 390px) and (max-width: 430px) {
+  .admin-calendar-day {
+    font-size: 16px.
+    border-radius: 14px.
+    max-width: 44px.
+  }
+}
+
+@media (min-width: 430px) {
+  .admin-calendar-day {
+    font-size: 16px.
+    border-radius: 14px.
+    max-width: 46px.
+  }
+}
